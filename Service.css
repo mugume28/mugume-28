@@ -1,0 +1,66 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: rgb(86, 104, 98);
+    color: rgb(116, 72, 72);
+}
+
+
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #cfe7ffff;
+}
+nav{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(161, 139, 112);
+    padding: 12px;
+    
+    
+}#div{
+    text-align: center;
+}
+
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #509499ff;
+    margin-bottom: 50px;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #18f89e70;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(92, 52, 52, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #9cb8caff;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 0.95rem;
+}

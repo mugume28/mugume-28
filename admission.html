@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+         
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('w.jfif');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .navbar {
+            background: linear-gradient(rgb(128, 207, 243), orchid);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            height: 70px;
+            border-bottom: 2px solid gold;
+        }
+
+        #s1 h6 {
+            color: orange; /* Ibara rya orange wifuzaga */
+            font-size: 22px;
+            animation: bounce 2s infinite;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: orange;
+            font-weight: bold;
+            font-size: 15px;
+            padding: 10px 15px;
+            transition: 0.5s;
+        }
+
+        .nav-links a:hover {
+            background-color: deepskyblue;
+            color: rgb(128, 207, 243);
+            border: 3px gold solid;
+            border-radius: 5px;
+        }
+
+        
+        .main-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 100px;
+            padding-bottom: 50px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+        }
+
+        .card-header h2 { color: #004085; }
+        .card-header p { color: #6c757d; font-weight: bold; margin-bottom: 20px; }
+
+       
+        .input-field { text-align: left; margin-bottom: 15px; }
+        .input-field label { display: block; margin-bottom: 5px; font-weight: 600; }
+        .input-field input, .input-field select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(to right, #004085, deepskyblue);
+            color: white;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover { transform: scale(1.02); }
+
+        footer {
+            background: linear-gradient(rgb(128, 207, 243), orchid);
+            color: orange;
+            text-align: center;
+            padding: 20px;
+            font-weight: bold;
+            border-top: 2px solid gold;
+            width: 100%;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+      
+        .success-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+   
+    <nav class="navbar">
+        <div id="s1">
+            <h6>WELCOME TO GITWE TSS
+                
+            </h6>
+        </div>
+        <ul class="nav-links">
+            <a href="home.html">HOME</a></li>
+            <a href="about us.html">ABOUT US</a></li>
+            <a href="Service.html">SERVICES</a></li>
+            <a href="Academics.html">ACADEMICS</a></li>
+        <a href="admission.html" style="border-bottom: 2px solid gold;">ADMISSION</a></li>
+        <a href="contact us.html">CONTACT US</a></li>
+            <a href="gallery.html">GALLERY</a></li>
+        </ul>
+    </nav>
+
+   
+    <div class="main-container">
+        <div class="card" id="mainCard">
+            <div class="card-header">
+                <h2>ADMISSION FORM</h2>
+                <p>Fill the form to apply</p>
+            </div>
+
+            <form id="admissionForm">
+                <div class="input-field">
+                    <label>NAME OF STUDENT</label>
+                    <input type="text" id="stuName" placeholder="Full Name" required>
+                </div>
+                <div class="input-field">
+                    <label>EMAIL OF PARENT</label>
+                    <input type="email" id="stuEmail" placeholder="example@mail.com" required>
+                </div>
+                <div class="input-field">
+                    <label>TRADE</label>
+                    <select id="courseSelect" required>
+                        <option value="">CHOOSE YOUR TRADE</option>
+                        <option value="SOFTWARE DEVELOPMENT">SOFTWARE DEVELOPMENT</option>
+                        <option value="COMPUTER SYSTEM AND ARTETECHER">COMPUTER SYSTEM AND ARTETECHER</option>
+                        <option value="SOFTWARE AND EMBEENDED SYSTEM">SOFTWARE AND EMBEENDED SYSTEM</option>
+                         <option value="NETWPRKING AND INNFORMATION TECHNOLOGY">NETWPRKING AND INNFORMATION TECHNOLOGY</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">SUBMIT ADMISSION</button>
+            </form>
+        </div>
+
+        
+        <div id="successView" class="card success-box">
+            <h1 style="color: green; font-size: 50px;">✓</h1>
+            <h3>SUCCESSFUL!</h3>
+            <p id="resultText" style="margin-top: 15px;"></p>
+            <button onclick="location.reload()" style="margin-top: 20px; padding: 10px; cursor:pointer;">Back to Form</button>
+        </div>
+    </div>
+
+    
+    <footer>
+       & copyrightMUGUME DAN
+    </footer>
+
+    <script>
+        const myForm = document.getElementById('admissionForm');
+        const mainCard = document.getElementById('mainCard');
+        const successView = document.getElementById('successView');
+        const resultText = document.getElementById('resultText');
+
+        myForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const izina = document.getElementById('stuName').value;
+            const trade = document.getElementById('courseSelect').value;
+
+            mainCard.style.display = 'none';
+            successView.style.display = 'block';
+            resultText.innerHTML = "Murakoze, ubusabe bwa <b>" + izina + "</b> bwo kwiga <b>" + trade + "</b> bwakiriwe.";
+        });
+    </script>
+</body>
+</html>

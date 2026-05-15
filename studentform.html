@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<body>
+    <header>
+        <div class="logo">
+            <nav>
+                <a href="home.html">HOME</a>
+                <a href="About us.html">ABOUT US </a>
+                <a href="Service.html">SERVICE</a>
+                <a href="registration.html">REGISTRATION</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="reistration.html">ADMISSION</a>
+                <a href="Academics.html">ACADEMICS</a>
+                <a href="Contact.html">CONTACT US</a>
+            </nav>
+        </div>
+    </header>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Representative</title>
+    <link rel="stylesheet" href="GITWE.CSS">
+    <style>
+       
+        
+        
+        .recordform{
+            float:right;
+        }
+
+        .main-content {
+            margin-left: 320px; 
+            padding: 20px;
+            
+        }
+
+        table { width: 100%; }
+        td { padding: 8px; }
+        footer { margin-top: 50px; width: 80%; }
+        
+   
+    .record-sidebar {
+        position: fixed;
+        left: 20px;
+        top: 100px;
+        width: 250px; 
+        background-color: #887575;
+        padding: 10px; 
+        border: 2px solid #333;
+        border-radius: 8px;
+        
+        z-index: 100;
+    }
+
+    .record-sidebar td {
+        padding: 4px;
+        font-size: 14px; 
+    }
+
+    .record-sidebar input {
+        padding: 3px; 
+    }
+
+   
+   
+
+    
+    table { width: 100%; }
+    footer { margin-top: 50px;
+         width: 80%; 
+         clear: both; }
+    
+    .record-sidebar button {
+        padding: 5px;
+        font-size: 12px;
+        margin-top: 5px;
+    }
+</style>
+    
+</head>
+<body>
+
+  
+    <div class="record-sidebar">
+        <form id="recordForm">
+            <fieldset>
+                <legend><b>Additional Records</b></legend>
+                <table>
+                    <tr>
+                        <td>Game:</td>
+                        <td><input type="text" id="game" placeholder="Enter game"></td>
+                    </tr>
+                    <tr>
+                        <td>Age:</td>
+                        <td><input type="number" id="age" placeholder="Age"></td>
+                    </tr>
+                    <tr>
+                        <td>District:</td>
+                        <td><input type="text" id="district" placeholder="District"></td>
+                    </tr>
+                    <tr>
+                        <td>Province:</td>
+                        <td><input type="text" id="province" placeholder="Province"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <button type="submit">Submit</button>
+                            <button type="reset">Reset</button>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+        </form>
+    </div>
+
+    <div class="main-content">
+        <center><h2>Confirmation of Student's Detail</h2></center>
+        <form id="mainForm" action="home.html">
+            <fieldset>
+                <legend><b>Student Information</b></legend>
+                <table>
+                    <tr>
+                        <td><label for="name">All names:</label></td>
+                        <td><input type="text" id="name" name="student_name" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="dob">Date of Birth:</label></td>
+                        <td><input type="date" id="dob" name="dob" required></td>
+                    </tr>
+                    <tr>
+                        <td><label>Gender:</label></td>
+                        <td>
+                            <input type="radio" name="gender" value="Male"> Male
+                            <input type="radio" name="gender" value="Female"> Female
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email:</label></td>
+                        <td><input type="email" id="email" name="email"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="ishuri">Level:</label></td>
+                        <td>
+                            <select id="ishuri">
+                                <option value="primary">Primary</option>
+                                <option value="secondary">Secondary</option>
+                                <option value="university">University</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><button type="submit">Submit Details</button></td>
+                    </tr>
+                </table>
+            </fieldset>
+        </form>
+    </div>
+
+    <footer>
+        <hr>
+        <center><h1>&copy; MUGUME DAN</h1></center>
+    </footer>
+
+    <script src="student.js"></script>
+</body>
+</html>

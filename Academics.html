@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academics</title>
+    <link rel="stylesheet" href="Acade.css">
+   
+    <style>
+        .form-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 20px;
+            gap: 40px;
+        }.nav{
+            background-color:black blue;
+        }
+
+        .form-section {
+            flex: 1;
+        }
+
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px;
+            vertical-align: middle;
+        }
+
+       
+        footer {
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            clear: both;
+        }
+
+        .btn-trainee, .btn-trainer {
+            width: 100%;
+            padding: 10px;
+            cursor: pointer;
+        }  .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: orange;
+            font-weight: bold;
+            font-size: 15px;
+            padding: 10px 15px;
+            transition: 0.5s;
+        }
+
+        .nav-links a:hover {
+            background-color: deepskyblue;
+            color: rgba(58, 31, 0, 0);
+            border: 1px gold solid;
+            border-radius: 2px;
+        }
+
+        footer {
+            background: linear-gradient(rgba(105, 131, 143, 1), orchid);
+            color: orange;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            border-top: 2px solid gold;
+            width: 100%;
+        }
+    </style><body>
+ <nav class="navbar">
+        <div id="s1">
+            <h6>WELCOME TO GITWE TSS
+
+            </h6>
+        </div>
+        <ul class="nav-links">
+    
+        <a href="home.html">HOME</a>
+        <a href="About.html">ABOUT US</a>
+        <a href="service.html">SERVICE</a>
+         <a href="registation.html">REGISTRATION</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="admission.html">ADMISSION</a>
+        <a href="Academics.html">ACADEMIC</a>
+        <a href="Contact.html">CONTACT</a>
+    </nav></U>
+
+
+    <div class="form-wrapper">
+        
+        <div class="form-section">
+            <h2>Trainer Profile</h2>
+            <form id="trainerForm">
+                <table>
+                    <tr>
+                        <td><label for="trName">Name:</label></td>
+                        <td><input type="text" id="trName" name="trName" required></td>
+                    </tr>
+                     <tr>
+                        <td><label for="email">Email:</label></td>
+                        <td><input type="email" id="email" name="Email" placeholder="Enter Email" required></td>
+                    </tr>
+                    <td><label for="Id number">Enter ID number:</label></td>
+                        <td><input type="text" id="id" name="ID number"placeholder="Enter ID number" required></td>
+                     <tr>
+                        <td><label for="Phone number"> phone number</label></td>
+                        <td><input type="text" id="phone number" name="Enter phone number" placeholder="Enter phone number" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="specialty">Expertise:</label></td>
+                        <td><input type="text" id="specialty" name="specialty" placeholder="e.g. Data Science"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="bio">Bio:</label></td>
+                        <td><textarea id="bio" rows="3" style="width: 100%;"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td><label for="cert">Cert:</label></td>
+                        <td><input type="file" id="cert" name="cert"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"><button type="submit" class="btn-trainer">Register Trainer</button></td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+
+        <div class="vertical-divider"></div>
+
+        <div class="form-section">
+            <h2>Trainee Registration</h2>
+            <form id="traineeForm">
+                <table>
+                    <tr>
+                        <td><label for="tName">Full Name:</label></td>
+                        <td><input type="text" id="tName" name="tName" placeholder="Full Name" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email:</label></td>
+                        <td><input type="email" id="email" name="Email" placeholder="Enter Email" required></td>
+                    </tr>
+                     <tr>
+                        <td><label for="Phone number"> phone number</label></td>
+                        <td><input type="text" id="phone number" name="Enter phone number" placeholder="Enter phone number" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="course">Course:</label></td>
+                        <td>
+                            <select id="course" name="course">
+                                <option value="cs">Computer System and Architecture</option>
+                                <option value="ba">Software Development</option>
+                                <option value="eng">Networking and IT</option>
+                                <option value="embed">Software and Embedded Systems</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label>Skill Level:</label></td>
+                        <td>
+                            <input type="radio" name="level" value="beginner"> Beg.
+                            <input type="radio" name="level" value="intermediate"> Int.
+                            <input type="radio" name="level" value="advanced"> Adv.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"><button type="submit" class="btn-trainee">Submit Application</button></td>
+                    </tr>
+                </table>
+            </form>
+        </div><footer>
+        &copy; MUGUME DAN. 
+    </footer>
+
+    <script src="Acade.js"></script>
+
+</body>
+</html>

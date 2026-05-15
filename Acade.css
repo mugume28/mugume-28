@@ -1,0 +1,99 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+/* Navigation Bar at the Top */
+header {
+    background-color: #2c3e50;
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+/* Form Layout Wrapper */
+.form-wrapper {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 20px;
+}
+
+.form-section {
+    flex: 1;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Different Colors for Each Table */
+#trainerForm {
+    background-color: #e8f4fd; /* Light Blue */
+    border: 1px solid #3498db;
+}
+
+#traineeForm {
+    background-color: #fdf2e9; /* Light Orange */
+    border: 1px solid #e67e22;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 8px;
+}
+
+/* Button Styling */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.btn-trainer { background-color: #3498db; }
+.btn-trainee { background-color: #e67e22;
+padding-bottom: 150px; }
+
+button:hover { opacity: 0.8; }
+
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #666;
+    float: none;
+}
